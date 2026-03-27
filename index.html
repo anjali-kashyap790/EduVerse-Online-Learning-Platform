@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>School management</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="school.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <nav>
+    <img src="logo.svg" alt="">
+    <div class="navigation">
+      <ul>
+        <i id="menu-close" class="fas fa-times"></i>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">About</a></li>
+        <li><a href="#experts">Community</a></li>
+        <li><a href="#course">Courses</a></li>
+        <li><a href="#registration">Contact</a></li>
+        <li><a href="#" id="login-open-btn" class="login-btn navbar-btn">Login</a></li>
+      </ul>
+      <img id="menu-btn" src="menu.png" alt="">
+    </div>
+  </nav>
+
+  <!-- Home -->
+
+  <section id="home" data-aos="fade-in" data-aos-duration="1500">
+    <h2>Enhance Your Future with TechEduca</h2>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Asperiores harum nostrum, quo est itaque, perferendis
+      dolores doloribus accusamus consequuntur modi ex quisquam!</p>
+    <div class="btn">
+      <a class="blue" href="#">Learn More</a>
+      <a class="yellow" href="#">Visit Courses</a>
+    </div>
+  </section>
+
+  <!-- Features -->
+
+  <section id="features" data-aos="fade-up" data-aos-duration="1000">
+    <h1>Awesome Features</h1>
+    <p>Replenish man have thing gathering lights yielding shall you</p>
+    <div class="fea-base">
+      <div class="fea-box">
+        <i class="fa-solid fa-graduation-cap"></i>
+        <h3> Scholarship Facility</h3>
+        <p>One make creepeth, man bearing theira fireament won't great heaven.</p>
+      </div>
+
+      <div class="fea-box">
+        <i class="fa-solid fa-stamp"></i>
+        <h3> Dell Online Course</h3>
+        <p>One make creepeth, man bearing theira fireament won't great heaven.</p>
+      </div>
+
+      <div class="fea-box">
+        <i class="fas fa-award"></i>
+        <h3> Global certificate</h3>
+        <p>One make creepeth, man bearing theira fireament won't great heaven.</p>
+      </div>
+    </div>
+  </section>
+
+  <!--Coureses-->
+
+  <section id="course" data-aos="fade-up" data-aos-duration="1000">
+    <h1>Our Popular Coureses</h1>
+    <p>Replenish man have thing gathering lights yielding shall you</p>
+
+    <!-- Filter Buttons -->
+    <div class="course-filters" data-aos="fade-up" data-aos-delay="100">
+      <button class="filter-btn active" data-filter="all">All Courses</button>
+      <button class="filter-btn" data-filter="dev">Development</button>
+      <button class="filter-btn" data-filter="data">Data Science</button>
+    </div>
+
+    <div class="course-box">
+
+      <div class="courses item" data-category="dev">
+        <img src="c1.jpg" alt="">
+        <div class="details">
+          <span>Updated 21/8/21</span>
+          <h6>Javascript Beginners Courses</h6>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <span>(239)</span>
+            <p>$79.99</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="courses item" data-category="dev">
+        <img src="c2.jpg" alt="">
+        <div class="details">
+          <span>Updated 21/8/21</span>
+          <h6>CSS Beginners Courses</h6>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <span>(239)</span>
+            <p>$89.99</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="courses item" data-category="dev">
+        <img src="c3.jpg" alt="">
+        <div class="details">
+          <span>Updated 21/8/21</span>
+          <h6>Python Complete Courses</h6>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <span>(239)</span>
+            <p>$69.99</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="courses item" data-category="data">
+        <img src="c4.jpg" alt="">
+        <div class="details">
+          <span>Updated 21/8/21</span>
+          <h6>Data Analyst Courses</h6>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <span>(239)</span>
+            <p>$59.99</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="courses item" data-category="dev">
+        <img src="c5.jpg" alt="">
+        <div class="details">
+          <span>Updated 21/8/21</span>
+          <h6>DSA Complete Courses</h6>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <span>(239)</span>
+            <p>$69.99</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="courses item" data-category="data">
+        <img src="c6.jpg" alt="">
+        <div class="details">
+          <span>Updated 21/8/21</span>
+          <h6>Artificial Intelligence Courses</h6>
+          <div class="star">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <span>(239)</span>
+            <p>$99.99</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Registration -->
+
+  <section id="registration" data-aos="flip-up" data-aos-duration="1000">
+    <div class="reminder">
+      <p>Get 100 Online Courses for Free</p>
+      <h1>Register To Get It</h1>
+      <div class="time">
+        <div class="date">
+          18 <br>Days
+        </div>
+        <div class="date">
+          23 <br>Hours
+        </div>
+        <div class="date">
+          06 <br>Minutes
+        </div>
+        <div class="date">
+          58 <br>Seconds
+        </div>
+      </div>
+    </div>
+
+    <div class="form">
+      <h3>Create Free Account NOW!</h3>
+      <input type="text" placeholder="Name" name="" id="">
+      <input type="text" placeholder="Email Address" name="" id="">
+      <input type="text" placeholder="Phone Number" name="" id="">
+      <div class="btn">
+        <a class="yellow" href="#">Submit Form</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Profiles -->
+
+  <section id="experts" data-aos="fade-up" data-aos-duration="1000">
+    <h1>Community Experts</h1>
+    <p>Replenish man have thing gathering lights yielding shall you</p>
+    <div class="expert-box">
+
+      <div class="profile">
+        <img src="Profile1.jpg" alt="" class="profile-pic">
+        <h6>Ema Irnik</h6>
+        <p>Python & Algorithm Expert </p>
+        <div class="pro-links">
+          <i class="fab fa-facebook"></i>
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-linkedin-in"></i>
+        </div>
+      </div>
+
+      <div class="profile">
+        <img src="pro4.webp" alt="" class="profile-pic">
+        <h6>Jason</h6>
+        <p>Data Design Expert</p>
+        <div class="pro-links">
+          <i class="fab fa-facebook"></i>
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-linkedin-in"></i>
+        </div>
+      </div>
+
+      <div class="profile">
+        <img src="pro2.jpg" alt="" class="profile-pic">
+        <h6>Maalik</h6>
+        <p>Full Stack Developer</p>
+        <div class="pro-links">
+          <i class="fab fa-facebook"></i>
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-linkedin-in"></i>
+        </div>
+      </div>
+
+      <div class="profile">
+        <img src="pro3.jpg" alt="" class="profile-pic">
+        <h6>Jennifer</h6>
+        <p>Design Experts</p>
+        <div class="pro-links">
+          <i class="fab fa-facebook"></i>
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-linkedin-in"></i>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!--footer-->
+
+  <footer>
+    <div class="footer-col">
+      <h3>Top Products</h3>
+      <li>Manage Reputations</li>
+      <li>Power Tools</li>
+      <li>Managed Website</li>
+      <li>Marketing Services</li>
+    </div>
+
+    <div class="footer-col">
+      <h3>Top Courses </h3>
+      <li>Manage Reputations</li>
+      <li>Power Tools</li>
+      <li>Managed Website</li>
+      <li>Marketing Services</li>
+      <li>Marketing Roadmap</li>
+      <li>Software Engineer Resourses </li>
+      <li>Data Analyst</li>
+    </div>
+
+    <div class="footer-col">
+      <h3>Popular Products</h3>
+      <li>Manage Reputations</li>
+      <li>Power Tools</li>
+      <li>Managed Website</li>
+      <li>Marketing Services</li>
+      <li>Power BI</li>
+      <li>Devops</li>
+    </div>
+
+    <div class="footer-col">
+      <h3>Digital Marketing Products</h3>
+      <li>Manage Reputations</li>
+      <li>Power Tools</li>
+      <li>Managed Website</li>
+      <li>Marketing Services</li>
+      <li>Sales expereance</li>
+    </div>
+
+    <div class="footer-col">
+      <h3>Newsletter</h3>
+      <p>You can Trust us. we only send promo offers.</p>
+      <div class="subscribe">
+        <input type="text" name="" placeholder="Your Email address" id="">
+        <a class="yellow" href="#">SUBSCRIBE</a>
+      </div>
+    </div>
+
+    <div class="copyright">
+      <p>Copyright @2025 All rights reserved | This templates is made by Tech2etc. </p>
+      <div class="pro-links">
+        <a href="https://github.com/anjali-kashyap790" target="_blank">
+        <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.instagram.com/your-username" target="_blank">
+        <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/anjali-kashyap-6541b8256/" target="_blank">
+        <i class="fab fa-linkedin-in"></i>
+      </a>
+      </div>
+    </div>
+  </footer>
+  </footer>
+
+  <!-- Login Popup Modal -->
+  <div id="login-modal" class="modal">
+    <div class="modal-content" data-aos="zoom-in" data-aos-duration="500">
+      <span class="close-btn" id="login-close-btn">&times;</span>
+      <h2>Welcome Back!</h2>
+      <form id="login-form">
+        <input type="email" placeholder="Email Address" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit" class="blue-btn">Login</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Course Details Modal -->
+  <div id="course-modal" class="modal">
+    <div class="modal-content" data-aos="zoom-in" data-aos-duration="500">
+      <span class="close-btn" id="course-close-btn">&times;</span>
+      <h2 id="modal-course-title">Course Title</h2>
+      <p id="modal-course-desc" style="margin: 15px 0; color: #555;">This is a premium course covering everything you need to know to become a professional in this field. Join thousands of other students today!</p>
+      <div class="modal-info" style="display: flex; justify-content: space-between; align-items: center; margin-top: 20px;">
+        <h3 id="modal-course-price" style="color: #211564; font-weight: bold;">$99.99</h3>
+        <button class="yellow-btn" style="padding: 10px 20px; background: #FDC938; border: none; border-radius: 5px; cursor: pointer; color: white; font-weight: bold; font-family: 'Poppins', sans-serif;">Enroll Now</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="school.js"></script>
+
+</body>
+
+</html>
